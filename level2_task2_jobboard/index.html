@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerConnect - Job Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>Career<span>Connect</span></h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#jobs">Find Jobs</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <a href="#jobs" class="nav-btn">Explore Jobs</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">YOUR CAREER STARTS HERE</p>
+            <h1>Find Your <span>Dream Job</span></h1>
+            <p>Discover opportunities, connect with companies and build your future.</p>
+
+            <div class="search-box">
+                <input type="text" id="searchInput"
+                    placeholder="Search job title or company...">
+
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="IT">IT</option>
+                    <option value="Design">Design</option>
+                    <option value="Marketing">Marketing</option>
+                    <option value="Business">Business</option>
+                </select>
+
+                <button onclick="filterJobs()">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="jobs-section" id="jobs">
+        <div class="section-heading">
+            <p>CAREER OPPORTUNITIES</p>
+            <h2>Latest Job Openings</h2>
+            <span>Explore jobs that match your skills and interests.</span>
+        </div>
+
+        <div class="job-container" id="jobContainer"></div>
+
+        <p id="noResults" class="no-results" hidden>
+            No jobs found. Try another search.
+        </p>
+    </section>
+
+    <section class="about-section" id="about">
+        <h2>About CareerConnect</h2>
+        <p>
+            CareerConnect is a simple job board platform that helps job seekers
+            discover opportunities from different companies. Search for jobs,
+            explore categories and take the next step in your career.
+        </p>
+    </section>
+
+    <footer>
+        <p>© <span id="year"></span> CareerConnect. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
